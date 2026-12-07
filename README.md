@@ -10,6 +10,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://rayyanahmad.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-rayyanahmad.vercel.app-22c55e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website" />
+  </a>
+</p>
+
 ## 📌 About Me
 - I'm a Software Engineering graduate focused on building practical software with a strong foundation in backend development. I work mainly with Python and Django, and also C# with ASP.NET Core, building REST APIs and PostgreSQL-backed applications that solve real-world problems.
 - Alongside backend development, I work with AI engineering, machine learning, prompt engineering, and automation to build intelligent and efficient applications. I've worked on projects involving web applications, API integrations, RAG systems built on Gemini and pgvector, n8n automation workflows, data analysis, machine learning, cybersecurity, and AI-powered workflows.
@@ -255,6 +261,9 @@
 
 ## 🔗 Connect with Me
 <p align="center">
+  <a href="https://rayyanahmad.vercel.app">
+    <img src="https://cdn.simpleicons.org/vercel/ffffff" alt="Portfolio" width="40" />
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/rayyan-ahmad-6b349321b">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
   </a>&nbsp;&nbsp;&nbsp;
