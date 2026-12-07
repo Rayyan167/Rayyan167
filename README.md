@@ -264,7 +264,7 @@
   <a href="https://rayyanahmad.vercel.app">
     <img src="https://cdn.simpleicons.org/vercel/ffffff" alt="Portfolio" width="40" />
   </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/rayyan-ahmad-6b349321b">
+  <a href="https://www.linkedin.com/in/rayyan-ahmad-dev">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
   </a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:rayyan.ahmad167@gmail.com">
