@@ -30,7 +30,7 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+  <td width="50%" valign="top">
 
   <h3 align="center">🔍 GitHub Repository Health Analyzer</h3>
 
@@ -54,18 +54,117 @@
 
   <td width="50%" valign="top">
 
-   <h3 align="center">⚙️ Project Two</h3>
-
-  <p align="center">
-        <img src="https://img.shields.io/badge/COMING_SOON-00FFFF?style=for-the-badge&logoColor=black" />
-      </p>
-
-   <p>
-        Description will go here once the project is completed and ready to showcase.
-      </p>
+  <h3 align="center">💼 Job Application Tracker</h3>
 
    <p align="center">
-        <img src="https://img.shields.io/badge/IN_DEVELOPMENT-00FFFF?style=flat-square" />
+        <a href="https://github.com/Rayyan167/job-application-tracker">
+          <img src="https://img.shields.io/badge/VIEW_PROJECT-A855F7?style=for-the-badge&logo=github&logoColor=black" />
+        </a>
+      </p>
+
+  <p>
+        Full-stack tracker for a job search: JWT auth, a status pipeline from Applied to Offer, interview scheduling, search and filters, and a progress dashboard. Covered by 47 integration tests.
+      </p>
+
+  <p align="center">
+        <img src="https://img.shields.io/badge/C%23-A855F7?style=flat-square&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET_10-A855F7?style=flat-square&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-A855F7?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Bootstrap-A855F7?style=flat-square&logo=bootstrap&logoColor=white" />
+      </p>
+
+  </td>
+  </tr>
+  <tr>
+  <td width="50%" valign="top">
+
+  <h3 align="center">📦 Inventory Management System</h3>
+
+   <p align="center">
+        <a href="https://github.com/Rayyan167/inventory-management-system">
+          <img src="https://img.shields.io/badge/VIEW_PROJECT-A855F7?style=for-the-badge&logo=github&logoColor=black" />
+        </a>
+      </p>
+
+  <p>
+        Stock management with transactional stock in/out, an audit history for every change, and concurrency checks so two orders can never oversell the same units. Covered by 63 tests.
+      </p>
+
+  <p align="center">
+        <img src="https://img.shields.io/badge/C%23-A855F7?style=flat-square&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET_10-A855F7?style=flat-square&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-A855F7?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Bootstrap-A855F7?style=flat-square&logo=bootstrap&logoColor=white" />
+      </p>
+
+  </td>
+
+  <td width="50%" valign="top">
+
+  <h3 align="center">🧠 AI Resume Intelligence</h3>
+
+   <p align="center">
+        <a href="https://github.com/Rayyan167/ai-resume-intelligence">
+          <img src="https://img.shields.io/badge/VIEW_PROJECT-A855F7?style=for-the-badge&logo=github&logoColor=black" />
+        </a>
+      </p>
+
+  <p>
+        Matches a resume against a job description: Gemini structured extraction, exact and semantic skill matching with pgvector, a transparent Python-calculated score, and evidence-grounded RAG recommendations.
+      </p>
+
+  <p align="center">
+        <img src="https://img.shields.io/badge/Python-A855F7?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Django-A855F7?style=flat-square&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/pgvector-A855F7?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-A855F7?style=flat-square&logo=googlegemini&logoColor=white" />
+      </p>
+
+  </td>
+  </tr>
+  <tr>
+  <td width="50%" valign="top">
+
+  <h3 align="center">📄 Document Intelligence Chat</h3>
+
+   <p align="center">
+        <a href="https://github.com/Rayyan167/document-intelligence-chat">
+          <img src="https://img.shields.io/badge/VIEW_PROJECT-A855F7?style=for-the-badge&logo=github&logoColor=black" />
+        </a>
+      </p>
+
+  <p>
+        Upload PDFs and chat with them. A hand-built RAG pipeline (no LangChain) answers from your documents with page-level citations. Django REST API with JWT and a React + TypeScript frontend.
+      </p>
+
+  <p align="center">
+        <img src="https://img.shields.io/badge/Django-A855F7?style=flat-square&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/React-A855F7?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-A855F7?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/pgvector-A855F7?style=flat-square&logo=postgresql&logoColor=white" />
+      </p>
+
+  </td>
+
+  <td width="50%" valign="top">
+
+  <h3 align="center">📡 Remote Job Radar</h3>
+
+   <p align="center">
+        <a href="https://github.com/Rayyan167/remote-job-radar">
+          <img src="https://img.shields.io/badge/VIEW_PROJECT-A855F7?style=for-the-badge&logo=github&logoColor=black" />
+        </a>
+      </p>
+
+  <p>
+        n8n automation that collects remote backend jobs from three job boards, then Django de-duplicates and scores them with explainable rules and n8n emails a daily digest of the best matches.
+      </p>
+
+  <p align="center">
+        <img src="https://img.shields.io/badge/n8n-A855F7?style=flat-square&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-A855F7?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Django-A855F7?style=flat-square&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-A855F7?style=flat-square&logo=postgresql&logoColor=white" />
       </p>
 
   </td>
