@@ -10,19 +10,19 @@
   </a>
 </p>
 
-<img src="https://i.pinimg.com/originals/eb/7f/0c/eb7f0ccf927c93aeedbb3cf100d6fd29.gif" alt="Banner" width="100%" />
-
 ## 📌 About Me
-- I'm a Software Engineering student focused on building practical software with a strong foundation in backend development. My primary focus is Python, Django, PostgreSQL, REST APIs, and database-driven applications, with experience designing and developing systems that solve real-world problems.
-- Alongside backend development, I work with AI engineering, machine learning, prompt engineering, and automation to build intelligent and efficient applications. I've worked on projects involving web applications, API integrations, data analysis, machine learning, cybersecurity, and AI-powered workflows.
+- I'm a Software Engineering graduate focused on building practical software with a strong foundation in backend development. I work mainly with Python and Django, and also C# with ASP.NET Core, building REST APIs and PostgreSQL-backed applications that solve real-world problems.
+- Alongside backend development, I work with AI engineering, machine learning, prompt engineering, and automation to build intelligent and efficient applications. I've worked on projects involving web applications, API integrations, RAG systems built on Gemini and pgvector, n8n automation workflows, data analysis, machine learning, cybersecurity, and AI-powered workflows.
 - I enjoy taking an idea from a problem or requirement and turning it into a functional, well-structured solution. I'm particularly interested in opportunities where I can contribute to backend engineering and AI-driven software while continuing to build systems that are useful beyond just a demonstration.
 
 
 ## 🧠 My Focus Areas
 - Backend Development
+- Full-Stack Web Apps (ASP.NET Core & Django)
 - Database Development & PostgreSQL
 - REST API Development
 - AI Engineering
+- RAG & LLM Applications
 - Machine Learning
 - AI Automation
 
@@ -174,7 +174,7 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <a href="https://github.com/Rayyan167">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Rayyan167&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="Rayyan167's GitHub Stats" />
+    <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=Rayyan167&cache_seconds=7200&theme=radical&border_radius=10" alt="Rayyan167's GitHub Stats" />
   </a>
   <img src="https://streak-stats.demolab.com/?user=Rayyan167&theme=radical&hide_border=true&cache_seconds=86400" alt="Rayyan167's GitHub Streak" width="49%" />
 </p>
@@ -187,8 +187,9 @@
 
 <h3 align="center">Programming Languages</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />
 
 </p>
@@ -196,20 +197,39 @@
 <h3 align="center">Frontend</h3>
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="40" />
 
 </p>
 
 <h3 align="center">Backend</h3>
 <p align="center">
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" />
+  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/djangorest/djangorest-original.svg" alt="Django REST Framework" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core / .NET" width="40" />
 
 </p>
 
 <h3 align="center">Database</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />
+
+</p>
+
+<h3 align="center">AI & Automation</h3>
+<p align="center">
+  <img src="https://cdn.simpleicons.org/googlegemini" alt="Google Gemini" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/n8n/n8n-original.svg" alt="n8n" width="40" />
+
+</p>
+
+<h3 align="center">Testing</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" alt="pytest" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitest/vitest-original.svg" alt="Vitest" width="40" />
 
 </p>
 
@@ -229,13 +249,13 @@
 
 <p align="center">
   <a href="https://github.com/Rayyan167">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Rayyan167&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+    <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Rayyan167&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="www.linkedin.com/in/rayyan-ahmad-6b349321b">
+  <a href="https://www.linkedin.com/in/rayyan-ahmad-6b349321b">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
   </a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:rayyan.ahmad167@gmail.com">
